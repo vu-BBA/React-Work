@@ -1,0 +1,36 @@
+[
+  {
+    "id":1,
+    "title":"React Installation",
+    "para":"To install React, you can use Create React App by running the command: npx create-react-app my-app. This sets up a new React project with all necessary configurations.",
+    "btn":"React install"
+  },
+  {
+    "id":2,
+    "title":"JSX Syntax",
+    "para":"JSX is a syntax extension for JavaScript that looks similar to XML or HTML. It allows you to write HTML-like code within JavaScript, making it easier to create React components.",
+    "btn":"JSX Info"
+  },
+  {
+    "id":3,
+    "title":"Components",
+    "para":"Components are the building blocks of a React application. They can be functional or class-based and are used to encapsulate UI logic and rendering.",
+    "btn":"Component Guide"
+  },
+  {
+    "id":4,
+    "title":"State and Props",
+    "para":"State is a built-in object that holds data that may change over time, while props are used to pass data from parent to child components. Both are essential for managing data in React.",
+    "btn":"State & Props"
+  },
+  {
+    "id":5,
+    "title": "import React",
+    "para": "In React, you typically import the React library at the top of your JavaScript files using: import React from 'react'; This is necessary for using JSX and React features. "
+  },
+  {
+    "id":6,
+     "title": "Functional Components",
+     "para": "Functional components are JavaScript functions that return JSX. They are simpler and easier to read compared to class components."
+  }
+]
